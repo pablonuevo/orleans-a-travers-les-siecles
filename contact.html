@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contactez l'équipe du projet Orléans à travers les siècles."
+    />
+    <title>Contact | Orléans à travers les siècles</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html"
+        >Orléans <span>à travers les siècles</span></a
+      >
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenu" class="section-wrap page-main">
+      <header class="page-heading">
+        <h1>Nous contacter</h1>
+        <p>
+          Une question, une suggestion ou une anecdote historique à partager ?
+          Écrivez-nous.
+        </p>
+      </header>
+
+      <section class="contact-layout">
+        <form class="contact-form">
+          <fieldset class="form-field">
+            <legend>Coordonnées</legend>
+            <label for="nom">Nom</label
+            ><input
+              id="nom"
+              name="nom"
+              type="text"
+              autocomplete="family-name"
+              required
+            />
+
+            <label for="prenom">Prénom</label
+            ><input
+              id="prenom"
+              name="prenom"
+              type="text"
+              autocomplete="given-name"
+              required
+            />
+          </fieldset>
+
+          <fieldset class="form-field">
+            <legend>Contact</legend>
+            <label for="email">Adresse e-mail</label
+            ><input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            />
+
+            <label for="telephone">Téléphone</label
+            ><input
+              id="telephone"
+              name="telephone"
+              type="tel"
+              autocomplete="tel"
+            />
+          </fieldset>
+
+          <fieldset class="form-field">
+            <legend>Message</legend>
+            <label for="sujet">Sujet</label>
+            <input id="sujet" name="sujet" type="text" required />
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </fieldset>
+          <button class="button" type="submit">Envoyer le message</button>
+        </form>
+
+        <aside class="contact-aside">
+          <h2>Nos coordonnées</h2>
+          <address>
+            Orléans à travers les siècles<br />
+            1 place du Martroi<br />
+            45000 Orléans, France<br />
+            <a href="mailto:bonjour@orleans-histoire.fr"
+              >bonjour@orleans-histoire.fr</a
+            ><br />
+            <a href="tel:+33238000000">02 38 00 00 00</a>
+          </address>
+          <p>Adresse et coordonnées fictives utilisées pour cet exercice.</p>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <article class="footer-grid">
+        <section>
+          <a class="footer-brand" href="index.html"
+            >Orléans à travers les siècles</a
+          >
+          <p>Un regard curieux sur l'histoire et le patrimoine orléanais.</p>
+        </section>
+        <section>
+          <h2>Navigation</h2>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="apropos.html">À propos</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Nous contacter</h2>
+          <p>Orléans, France</p>
+          <p>
+            <a href="mailto:bonjour@orleans-histoire.fr"
+              >bonjour@orleans-histoire.fr</a
+            >
+          </p>
+          <p><a href="contact.html">Envoyer un message</a></p>
+        </section>
+      </article>
+      <p class="copyright">© 2026 Orléans à travers les siècles</p>
+    </footer>
+  </body>
+</html>
